@@ -1,0 +1,108 @@
+{
+  "7bc3f7ba-a5e5-4e6c-bd1d-ed3e6ef06616": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-07T05:11:42.874Z"
+  },
+  "d384d93c-c974-4ad1-9072-2cbba77dc743": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-07T05:19:48.022Z"
+  },
+  "3562afc7-f4cf-4202-9412-8b58cd89faa0": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-02-13T10:46:53.515Z",
+    "deadline": "2026-02-14T10:46:53.509Z"
+  },
+  "06eb3b6b-005b-47b3-bc77-e0c114ed533e": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T10:54:00.620Z",
+    "deadline": "2026-02-14T10:54:00.613Z"
+  },
+  "90725904-c122-4455-8305-433a68fa773e": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T11:12:07.993Z",
+    "deadline": "2026-02-14T11:12:07.987Z"
+  },
+  "07949d78-8565-422b-8e5b-e6ddde1b3567": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T12:05:07.551Z",
+    "deadline": "2026-02-14T12:05:07.546Z"
+  },
+  "1583f24d-2e8d-4c11-912b-7a54d5dd4948": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T12:13:18.527Z",
+    "deadline": "2026-02-14T12:13:18.526Z"
+  },
+  "18672e31-0874-44fc-bf0a-12832fc2c0ed": {
+    "encryption_key": "X:��Q�\u0014��\u001d���`�\u000f/5\rj�>�\u0019�Y8Ö@",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T12:30:36.758Z",
+    "deadline": "2026-02-14T12:30:36.752Z"
+  },
+  "dd5bb89f-7b80-402e-810e-95cdb360c082": {
+    "encryption_key": "X:��Q�\u0014��\u001d���`�\u000f/5\rj�>�\u0019�Y8Ö@",
+    "stop_signal": "0",
+    "timestamp": "2026-02-13T12:35:20.739Z",
+    "deadline": "2026-02-14T12:35:20.738Z"
+  },
+  "ad1e5abf-8311-44f3-ac9f-efbab988be37": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T12:36:53.574Z",
+    "deadline": "2026-02-14T12:36:53.573Z"
+  },
+  "d1cbcc7c-78ea-4c3d-9145-816bd2f4b974": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-02-13T13:23:09.865Z",
+    "deadline": "2026-02-14T13:23:09.858Z"
+  },
+  "5a28e051-cfff-4347-a179-3962a7e921f5": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "1",
+    "timestamp": "2026-02-13T13:24:51.644Z",
+    "deadline": "2026-02-14T13:24:51.644Z"
+  },
+  "60487ba2-ed46-4075-8f58-9285ea505077": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-11T16:09:03.623Z",
+    "deadline": "2026-05-12T16:09:03.617Z"
+  },
+  "f68fb370-9284-4c34-8f29-313ba52a8dc2": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-11T16:36:40.673Z",
+    "deadline": "2026-05-12T16:36:40.671Z"
+  },
+  "5ee4709e-5f99-4913-8526-b312abd513a5": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-11T16:44:19.884Z",
+    "deadline": "2026-05-12T16:44:19.883Z"
+  },
+  "afc4ac2f-5211-4b1e-9268-16fd97508d4f": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-11T16:53:28.038Z",
+    "deadline": "2026-05-12T16:53:28.037Z"
+  },
+  "2dca04a4-6506-4dcc-b6ac-fda6283105c5": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-20T11:00:26.999Z",
+    "deadline": "2026-05-21T11:00:26.994Z"
+  },
+  "6e99434b-694c-4c29-821f-d87768968028": {
+    "encryption_key": "WDp/f6/IUe8Ur4sd1vz5YLUPLzUNavQ+2hmQWTjDlkA=",
+    "stop_signal": "0",
+    "timestamp": "2026-05-20T11:06:04.677Z",
+    "deadline": "2026-05-21T11:06:04.676Z"
+  }
+}
